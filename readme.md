@@ -191,4 +191,4 @@ GitHub Pages.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](license)
