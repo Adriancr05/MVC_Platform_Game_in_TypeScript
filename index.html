@@ -1,0 +1,53 @@
+<!--
+  University of La Laguna
+  Higher School of Engineering and Technology
+  Degree in Computer Engineering
+  Interactive Application Programming
+
+  @author Adrián Castro Rodríguez
+  @author Bruno Morales Hernández
+  @author Ezequiel Juan Canale Oliva
+  @since Apr 27 2026
+  @desc Platform Game — application page.
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Adrián Castro Rodríguez">
+    <meta name="author" content="Bruno Morales Hernández">
+    <meta name="author" content="Ezequiel Juan Canale Oliva">
+    <meta name="description" content="2D platform game built with TypeScript and the HTML5 Canvas API following the MVC pattern.">
+    <title>Platform Game</title>
+    <link rel="stylesheet" href="./src/styles/theme.css">
+    <link rel="stylesheet" href="./src/styles/platform-game.css">
+    <script type="module" src="./src/main.ts"></script>
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>Platform Game</h1>
+      <nav class="app-nav">
+        <a href="diagram.html">Diagram</a>
+        <a href="docs/index.html">Documentation</a>
+        <a href="https://github.com/Adriancr05/MVC_Platform_Game_in_TypeScript">GitHub</a>
+      </nav>
+    </header>
+    <main class="app-main" id="app">
+      <div class="game">
+        <canvas id="main-canvas" class="game__canvas"></canvas>
+        <ul class="game__controls">
+          <li><span class="tag">←</span><span class="tag">→</span> Move</li>
+          <li><span class="tag">↑</span> Jump</li>
+          <li><span class="tag">Esc</span> Pause / Resume</li>
+        </ul>
+        <p class="status">Collect every coin to clear the level and avoid the lava. Audio starts on the first key press.</p>
+      </div>
+    </main>
+    <footer class="app-footer">
+      <p>Interactive Application Programming</p>
+      <p>Degree in Computer Engineering</p>
+    </footer>
+  </body>
+</html>

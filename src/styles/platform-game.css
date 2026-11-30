@@ -1,0 +1,50 @@
+/**
+ * University of La Laguna
+ * Higher School of Engineering and Technology
+ * Degree in Computer Engineering
+ * Interactive Application Programming
+ *
+ * @author Adrián Castro Rodríguez
+ * @author Bruno Morales Hernández
+ * @author Ezequiel Juan Canale Oliva
+ * @since Apr 27 2026
+ * @desc Platform Game — app-specific styles (game canvas and controls legend).
+ */
+
+.game {
+  margin: auto;
+  padding: 1.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  max-width: 100%;
+}
+
+.game__canvas {
+  max-width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  image-rendering: pixelated;
+}
+
+.game__controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.game__controls li {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.game .status {
+  text-align: center;
+}
