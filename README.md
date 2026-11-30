@@ -1,1 +1,0 @@
-# MVC_Platform_Game_in_TypeScript
